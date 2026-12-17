@@ -1,0 +1,12 @@
+.env
+models/
+cache/
+outputs/
+*.wav
+*.mp3
+*.flac
+*.safetensors
+*.bin
+*.gguf
+__pycache__/
+.venv/
